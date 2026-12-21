@@ -3,25 +3,22 @@ permissions:
   contents: write
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
-    paths:
-      - 'probe/**'
 jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: 装 ffmpeg
+      - name: setup
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg curl
-      - name: 探测
-        run: python3 probe/probe_url.py probe/urls.txt 8 2>&1 | tail -5
-      - name: 回写结果
+      - name: run
+        run: python3 probe/probe2.py probe/urls.txt 8 || true
+      - name: save
         if: always()
         run: |
-          git config user.name ci && git config user.email ci@local
+          git config user.name ci
+          git config user.email ci@local
           mv probe/urls.txt.result.json probe/last_result.json 2>/dev/null || true
           git add -f probe/last_result.json 2>/dev/null || true
-          git commit -q -m "probe result" 2>/dev/null || true
+          git commit -q -m "result" 2>/dev/null || true
           git push -q 2>/dev/null || true
