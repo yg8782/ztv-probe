@@ -1,42 +1,1202 @@
 [
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv003/index.m3u8",
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv046",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
+  "total": 5.14,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv058",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.15,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv009",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.15,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv034",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.14,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv065",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.15,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv003",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.14,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv156",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.14,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv062",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.15,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv054",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.07,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv061",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.09,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv063",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.06,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv045",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.04,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv084",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.06,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv085",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.08,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv039",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.07,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv004",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.08,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv052",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.04,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv158",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.06,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv109",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "http://106.107.177.216:5000/litv/4gtv-4gtv075",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.06,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv046",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.3,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv058",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.29,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv009",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.3,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv034",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.29,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv065",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.21,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv003",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv156",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.21,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv062",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv054",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv061",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv063",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.21,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv045",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.21,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv084",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.21,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv085",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv039",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv004",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv052",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv158",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv109",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: End of file",
+  "mb": 0.0
+ },
+ {
+  "url": "https://tv.iill.top/litv/4gtv-4gtv075",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.2,
+  "wh": "",
+  "err": "Error opening input files: Invalid data found when processing input",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv046&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.23,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv058&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.23,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv009&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.23,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv034&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.23,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv065&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv003&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv156&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv062&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv054&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv061&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv063&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv045&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv084&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv085&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv039&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv004&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv052&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv158&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv109&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.18,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://clawcloud.goiptv.de5.net/litv.php?id=4gtv-4gtv075&token=xiatianshigou",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 8.17,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv046",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.05,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv004/index.m3u8",
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv058",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv034/index.m3u8",
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv009",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
+  "total": 0.04,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv039/index.m3u8",
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv034",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv065",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv003",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv156",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv062",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv054",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv061",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv063",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv045",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv084",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv085",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv039",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv004",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv052",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv158",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv109",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://iptv.vip-tptv.xyz/litv.php?id=4gtv-4gtv075",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv046",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.07,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv058",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.07,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv009",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.05,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv034",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.05,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv065",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv003",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv156",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv062",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv054",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv061",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv063",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv045",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv084",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv085",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv039",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv004",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv052",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv158",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv109",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://ha.msbot.dpdns.org/4gtv_api.php?id=4gtv-4gtv075",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv046",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.08,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv058",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.08,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv009",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.08,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv034",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.07,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv065",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv003",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv156",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv062",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.04,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv054",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv061",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv063",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv045",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv084",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv085",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv039",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv004",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv052",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv158",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv109",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
+  "mb": 0.0
+ },
+ {
+  "url": "https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv075",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 5.05,
+  "wh": "",
+  "err": "Error opening input files: Connection timed out",
   "mb": 0.0
  },
  {
@@ -44,27 +1204,7 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv054/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.24,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv055/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.23,
+  "total": 0.11,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
@@ -74,13 +1214,13 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.24,
+  "total": 0.12,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv061/index.m3u8",
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv009/index.m3u8",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
@@ -90,17 +1230,7 @@
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv062/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.06,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv063/index.m3u8",
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv034/index.m3u8",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
@@ -114,47 +1244,17 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.1,
+  "total": 0.04,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
  },
  {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv045/index.m3u8",
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv003/index.m3u8",
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.05,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv084/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.11,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv085/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.11,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-4gtv052/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.11,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
@@ -164,7 +1264,107 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.09,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv062/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv054/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv061/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv063/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv045/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv084/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv085/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv039/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv004/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.03,
+  "wh": "",
+  "err": "Error opening input files: Input/output error",
+  "mb": 0.0
+ },
+ {
+  "url": "http://tv543.ddns.net:50007/4gtv-4gtv052/index.m3u8",
+  "ok": false,
+  "frames": 0,
+  "first_frame": 0.0,
+  "total": 0.04,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
@@ -174,7 +1374,7 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.06,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
@@ -184,7 +1384,7 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.08,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
@@ -194,77 +1394,7 @@
   "ok": false,
   "frames": 0,
   "first_frame": 0.0,
-  "total": 0.06,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-live047/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.1,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-live046/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.1,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/4gtv-live207/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.1,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/litv-ftv07/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.1,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/litv-ftv09/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.1,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/litv-ftv16/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.07,
-  "wh": "",
-  "err": "Error opening input files: Input/output error",
-  "mb": 0.0
- },
- {
-  "url": "http://tv543.ddns.net:50007/litv-live207/index.m3u8",
-  "ok": false,
-  "frames": 0,
-  "first_frame": 0.0,
-  "total": 0.05,
+  "total": 0.03,
   "wh": "",
   "err": "Error opening input files: Input/output error",
   "mb": 0.0
